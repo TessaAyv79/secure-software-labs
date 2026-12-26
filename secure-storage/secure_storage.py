@@ -1,9 +1,7 @@
 """
-Lab 1 - DevSecOps Fundamentals & SDLC Security Integration
 Secure data storage and integrity verification for users.json
 
 Author: Nejla Ayvazoglu
-Course: MCSC 6002 - Cybersecurity Architecture, Design, and Secure Software Development
 """
 
 import hashlib
@@ -21,7 +19,7 @@ FIELDS = ("username", "password", "email")
 
 
 # ---------------------------------------------------------------
-# Step 1: File handling and user input (Task 2a)
+# Step 1: File handling and user input
 # ---------------------------------------------------------------
 
 def load_users(path):
@@ -55,7 +53,7 @@ def get_user_input():
 
 
 # ---------------------------------------------------------------
-# Step 2: Integrity values (Task 2c)
+# Step 2: Integrity values
 # ---------------------------------------------------------------
 
 def compute_record_hash(user):
@@ -74,7 +72,7 @@ def compute_field_hashes(user):
 
 
 # ---------------------------------------------------------------
-# Step 3: Encryption of sensitive data (Task 2b)
+# Step 3: Encryption of sensitive data
 # ---------------------------------------------------------------
 
 def load_or_create_key(path=KEY_FILE):
@@ -120,7 +118,7 @@ def secure_store(fernet, users):
 
 
 # ---------------------------------------------------------------
-# Step 4: Integrity verification (Task 2d and Task 4)
+# Step 4: Integrity verification
 # ---------------------------------------------------------------
 
 def to_plaintext(fernet, stored):
@@ -210,7 +208,7 @@ def add_new_user(fernet, users):
 
 def show_menu():
     """Print the menu options."""
-    print("\n--- Lab 1: Secure Storage Menu ---")
+    print("\n--- Secure Storage Menu ---")
     print("1. Secure users.json (encrypt + hash)")
     print("2. Add a new user")
     print("3. Verify integrity of users.json")
