@@ -2,8 +2,6 @@
 
 **Small Python projects that each demonstrate a core application security control.**
 
-> Coursework for *Cybersecurity Architecture, Design, and Secure Software Development*, Humber Polytechnic, 2026.
-
 | Folder | What it demonstrates |
 |---|---|
 | `secure-storage/` | Protected storage and integrity checks for user records |
@@ -24,7 +22,7 @@ cd ../integrity && python demo.py 4.4 auto    # tamper detection demo
 
 ## Limitations
 
-These are teaching examples. Keys are created on the local machine at first run. A production
+These are small reference examples. Keys are created on the local machine at first run. A production
 system would keep them in a key vault or HSM.
 
 ## Author
