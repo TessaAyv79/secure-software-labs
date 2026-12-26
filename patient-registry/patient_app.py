@@ -1,10 +1,10 @@
 # patient_app.py
 # ---------------------------------------------------------------------------
-# MCSC 6002 - Assignment 5 - Part B: Secure Mini Application
-# Student: Nejla Ayvazoglu
+# Secure Mini Application
+# Author: Nejla Ayvazoglu
 #
-# A console-based patient registry that applies the secure coding lessons
-# from Part A. The user can:
+# A console-based patient registry that applies secure coding
+# practices. The user can:
 #   1. Register a patient (numeric ID + name)
 #   2. Search for a patient by ID
 #   3. View the stored records exactly as they are saved on disk (encrypted)

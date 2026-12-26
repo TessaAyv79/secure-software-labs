@@ -1,7 +1,7 @@
 # test_patient_app.py
 # ---------------------------------------------------------------------------
-# MCSC 6002 - Assignment 5 - Part B: Testing Requirement (pytest)
-# Student: Nejla Ayvazoglu
+# Tests for the secure patient registry (pytest)
+# Author: Nejla Ayvazoglu
 #
 # How to run (from the same folder as patient_app.py):
 #     python -m pytest -v test_patient_app.py
