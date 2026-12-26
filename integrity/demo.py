@@ -1,5 +1,5 @@
 """
-Lab 5 demo - runs each task so it can be shown with a screenshot.
+File integrity demo - runs each check on its own.
 Author: Nejla Ayvazoglu
 
 How to run:
@@ -229,7 +229,7 @@ def task_4_4(args):
 
 
 # ===========================================================================
-# SECTION 5 - SAMPLE EXECUTION OUTPUT (same format as the lab sheet)
+# SECTION 5 - SAMPLE EXECUTION OUTPUT (console format)
 # ===========================================================================
 def sample():
     title("5. Sample Execution Output")
@@ -266,7 +266,7 @@ def sample():
 
 if __name__ == "__main__":
     # Windows terminals sometimes cannot print the arrow character → ;
-    # reconfigure stdout to UTF-8 so the output looks like the lab sheet.
+    # reconfigure stdout to UTF-8 so the symbols print correctly.
     try:
         sys.stdout.reconfigure(encoding="utf-8")
     except AttributeError:

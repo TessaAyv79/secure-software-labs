@@ -1,7 +1,6 @@
 """
-Lab 5 - Hashes & Anti-Tampering Mechanisms
+Hashes & Anti-Tampering Mechanisms
 Author:  Nejla Ayvazoglu
-Course:  MCSC 6002 - Cybersecurity Architecture, Design, and Secure Software Development
 
 Scenario
 --------
@@ -9,7 +8,7 @@ A healthcare application must protect stored data and its own files. An
 attacker may (1) modify stored data, (2) tamper with application files, or
 (3) replay a request that was valid earlier. This module holds the building
 blocks that detect or stop those attacks. demo.py calls them and prints the
-results for the screenshots.
+results.
 
 What is in this file
 --------------------
@@ -18,8 +17,8 @@ What is in this file
   4.3 NONCE replay protection   -> ReplayGuard (with signed requests)
   4.4 File tampering detection  -> sha256_file, FileIntegrityMonitor
 
-Key idea of the lab
--------------------
+Key idea
+--------
   * A HASH proves that data did not change - but anyone can recompute a hash,
     so an attacker who changes the data can also change the stored hash.
   * A MAC (HMAC) mixes a SECRET KEY into the hash. Without the key an attacker
