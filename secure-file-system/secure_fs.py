@@ -1,7 +1,6 @@
 """
-Lab 3 - Secure File System Simulator (healthcare analytics platform)
+Secure File System Simulator (healthcare analytics platform)
 Author: Nejla Ayvazoglu
-Course: MCSC 6002 - Cybersecurity Architecture, Design, and Secure Software Development
 
 Components
   4.1 RBAC with role hierarchy  (Admin > Doctor > Nurse > Guest) + authentication (bcrypt)

@@ -1,5 +1,5 @@
 """
-Lab 3 demo - run one section at a time and take screenshots.
+Secure file system demo - run one section at a time.
 
     python demo.py 4.1     RBAC, role hierarchy, authentication
     python demo.py 4.2     Unix-style permission checks + deny
